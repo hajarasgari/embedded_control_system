@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Build files
+build/
+*.o
+*.elf
+*.bin
+*.map
+
+# STM32CubeIDE
+*.ioc.metadata
+Debug/
+Release/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

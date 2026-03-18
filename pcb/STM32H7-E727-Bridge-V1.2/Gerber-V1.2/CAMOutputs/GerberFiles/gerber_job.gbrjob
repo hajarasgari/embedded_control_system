@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-02-04T08:19:49Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.6.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.57,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "STM32H7-E727-Bridge-V1.2"
+        },
+        "Owner": "Hajar Asgari <hajar_asgari@hotmail.com>",
+        "Size": {
+            "X": 62.153613,
+            "Y": 48.740188
+        }
+    }
+}
